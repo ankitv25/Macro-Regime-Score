@@ -1,9 +1,9 @@
-# MRS Refresh Log — last published run 2026-11-25 23:11 UTC
+# MRS Refresh Log — last published run 2026-12-01 04:51 UTC
 
-**Path:** new_month  |  **Runner:** src/mrs_gha_runner.py (GitHub Actions)
+**Path:** resync  |  **Runner:** src/mrs_gha_runner.py (GitHub Actions)
 
 **Data through:** 2026-10-31  |  **Regime:** Neutral  |  **Composite:** +0.1660z  |  **Score:** 3.17/5
 
-**Previous data_through:** 2026-09-30  → advanced this run.
+**Previous data_through:** 2026-10-31  → unchanged (revisions / market data only).
 
 The dashboard rebuilds daily; `data_through` only advances once every binding release for that month has landed (core PCE, ~27th of the following month, is the gate).

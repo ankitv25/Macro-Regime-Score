@@ -1,4 +1,4 @@
-# MRS Refresh Log — last published run 2026-12-01 04:51 UTC
+# MRS Refresh Log — last published run 2026-12-02 12:34 UTC
 
 **Path:** resync  |  **Runner:** src/mrs_gha_runner.py (GitHub Actions)
 

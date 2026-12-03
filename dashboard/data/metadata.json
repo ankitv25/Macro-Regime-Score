@@ -1,11 +1,11 @@
 {
   "version": "v2.1",
-  "generated_at": "2026-12-02 12:34",
+  "generated_at": "2026-12-03 16:44",
   "data_from": "2003-06-30",
   "data_through": "2026-10-31",
   "n_months": "281",
   "latest_regime_confirmed": "Neutral",
-  "latest_composite_z": "0.166",
-  "latest_display_score": "3.166",
+  "latest_composite_z": "0.1662",
+  "latest_display_score": "3.1662",
   "source": "src/refresh_dashboard.py \u2192 outputs/monitoring/"
 }

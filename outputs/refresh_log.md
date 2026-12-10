@@ -1,8 +1,8 @@
-# MRS Refresh Log — last published run 2026-12-09 00:53 UTC
+# MRS Refresh Log — last published run 2026-12-10 05:09 UTC
 
 **Path:** resync  |  **Runner:** src/mrs_gha_runner.py (GitHub Actions)
 
-**Data through:** 2026-10-31  |  **Regime:** Neutral  |  **Composite:** +0.1633z  |  **Score:** 3.16/5
+**Data through:** 2026-10-31  |  **Regime:** Neutral  |  **Composite:** +0.1628z  |  **Score:** 3.16/5
 
 **Previous data_through:** 2026-10-31  → unchanged (revisions / market data only).
 

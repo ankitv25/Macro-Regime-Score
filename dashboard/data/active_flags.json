@@ -1,3 +1,14 @@
 [
-
+  {
+    "level":"indicator",
+    "name":"i_pce_dev",
+    "flag":"deterioration warning",
+    "magnitude":-0.319
+  },
+  {
+    "level":"indicator",
+    "name":"s_bond",
+    "flag":"deterioration warning",
+    "magnitude":-0.826
+  }
 ]
